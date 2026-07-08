@@ -20,7 +20,7 @@ export function Landing() {
         </div>
         <div className="flex items-center gap-2">
           <Link href="/login" className="rounded-lg px-3 py-2 text-sm font-medium hover:bg-muted">
-            Sign in
+            Get Signed in
           </Link>
           <Link
             href="/signup"
